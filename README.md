@@ -1,4 +1,4 @@
-# 11月12日 | 最新Clash节点/Shadowrocket节点/Singbox节点/SSR节点/V2ray节点高速免费节点，最高速度21M/S 免费Clash机场订阅地址  更新时间 2026-11-12 08:24:23
+# 11月19日 | 最新Clash节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点高速免费节点，最高速度18.6M/S 免费Clash机场订阅地址  更新时间 2026-11-19 09:12:53
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://shareclash.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://shareclash.github.io/uploads/2026/11/0-20261112.yaml
-- https://shareclash.github.io/uploads/2026/11/1-20261112.yaml
-- https://shareclash.github.io/uploads/2026/11/2-20261112.yaml
-- https://shareclash.github.io/uploads/2026/11/3-20261112.yaml
-- https://shareclash.github.io/uploads/2026/11/4-20261112.yaml
+- https://shareclash.github.io/uploads/2026/11/0-20261119.yaml
+- https://shareclash.github.io/uploads/2026/11/1-20261119.yaml
+- https://shareclash.github.io/uploads/2026/11/2-20261119.yaml
+- https://shareclash.github.io/uploads/2026/11/3-20261119.yaml
+- https://shareclash.github.io/uploads/2026/11/4-20261119.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://shareclash.github.io/uploads/2026/11/0-20261112.txt
-- https://shareclash.github.io/uploads/2026/11/1-20261112.txt
-- https://shareclash.github.io/uploads/2026/11/2-20261112.txt
-- https://shareclash.github.io/uploads/2026/11/3-20261112.txt
-- https://shareclash.github.io/uploads/2026/11/4-20261112.txt
+- https://shareclash.github.io/uploads/2026/11/0-20261119.txt
+- https://shareclash.github.io/uploads/2026/11/1-20261119.txt
+- https://shareclash.github.io/uploads/2026/11/2-20261119.txt
+- https://shareclash.github.io/uploads/2026/11/3-20261119.txt
+- https://shareclash.github.io/uploads/2026/11/4-20261119.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://shareclash.github.io/uploads/2026/11/20261112.json
+- https://shareclash.github.io/uploads/2026/11/20261119.json
 
 ## 更多Clash节点订阅 ：
 
